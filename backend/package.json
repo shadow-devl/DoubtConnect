@@ -1,0 +1,27 @@
+{
+  "name": "@peer-help/backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend API service for Academic Peer-Help Platform",
+  "main": "src/app.ts",
+  "scripts": {
+    "dev": "echo \"Framework not yet installed. Run install after architecture approval.\"",
+    "build": "echo \"Framework not yet installed.\"",
+    "start": "echo \"Framework not yet installed.\"",
+    "lint": "echo \"Linter not yet configured.\"",
+    "typecheck": "echo \"TypeScript not yet configured.\"",
+    "test": "echo \"Test runner not yet configured.\"",
+    "test:unit": "echo \"Unit tests not yet configured.\"",
+    "test:integration": "echo \"Integration tests not yet configured.\"",
+    "db:migrate": "echo \"ORM/Migrations not yet configured.\"",
+    "db:seed": "echo \"Seed script not yet configured.\""
+  },
+  "keywords": [
+    "academic",
+    "peer-help",
+    "backend",
+    "api"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}
